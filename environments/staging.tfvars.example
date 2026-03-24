@@ -1,0 +1,13 @@
+environment = "staging"
+region = "us-east-1"
+vpc_cidr = "10.1.0.0/16"
+
+ami_id = "ami-0b6c6ebed2801a5cb"
+instance_type = "t2.micro"
+key_name = "YOUR_KEY_NAME"
+
+db_username = "YOUR_DB_USERNAME"
+db_password = "YOUR_DB_PASSWORD"
+
+bastion_instance_type = "t2.micro"
+allowed_ssh_ip = "YOUR_PUBLIC_IP/32"
